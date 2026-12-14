@@ -58,7 +58,7 @@
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.4,
       "position": [
-        224,
+        128,
         -96
       ],
       "id": "b76ff12c-ab67-4d69-af9f-7100d6f5249a",
@@ -81,7 +81,7 @@
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.4,
       "position": [
-        496,
+        672,
         -96
       ],
       "id": "597d98ec-a6e1-4677-8846-85fdce2c64e1",
@@ -91,22 +91,22 @@
       "parameters": {
         "documentId": {
           "__rl": true,
-          "value": "1Vm56N_d033rFw328mYyS5_M3cKwYRFGOO1ZySRWeF6Q",
+          "value": "1Sl0b5wKHzg6oB59EUcr8lndK80TNjagEVxJQxmAdexY",
           "mode": "list",
           "cachedResultName": "IAA_Chatbot_Conversations",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1Vm56N_d033rFw328mYyS5_M3cKwYRFGOO1ZySRWeF6Q/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1Sl0b5wKHzg6oB59EUcr8lndK80TNjagEVxJQxmAdexY/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": "gid=0",
           "mode": "list",
           "cachedResultName": "Sheet1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1Vm56N_d033rFw328mYyS5_M3cKwYRFGOO1ZySRWeF6Q/edit#gid=0"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1Sl0b5wKHzg6oB59EUcr8lndK80TNjagEVxJQxmAdexY/edit#gid=0"
         },
         "filtersUI": {
           "values": [
             {
-              "lookupColumn": "| session_id |",
+              "lookupColumn": "session_id",
               "lookupValue": "={{ $json.session_id }}"
             }
           ]
@@ -116,8 +116,8 @@
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.7,
       "position": [
-        352,
-        128
+        496,
+        -96
       ],
       "id": "f3ae7c18-fded-4006-a454-29a256bb0ea8",
       "name": "Load_Conversation_Memory",
@@ -154,15 +154,15 @@
       "type": "@n8n/n8n-nodes-langchain.googleGemini",
       "typeVersion": 1,
       "position": [
-        576,
-        128
+        688,
+        208
       ],
       "id": "442cd967-0f79-44fe-bb57-69728fd26219",
       "name": "AI_Reasoning_Engine",
       "credentials": {
         "googlePalmApi": {
-          "id": "TJFTMt9ISu9bQTph",
-          "name": "Google Gemini(PaLM) Api account 7"
+          "id": "T5Y7DJALyfhs7GvL",
+          "name": "Google Gemini(PaLM) Api account 8"
         }
       }
     },
@@ -207,8 +207,8 @@
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.4,
       "position": [
-        816,
-        -128
+        992,
+        -16
       ],
       "id": "075312a5-1c29-4f9b-89c0-7a03901bb2d4",
       "name": "Parse_AI_Output"
@@ -241,8 +241,8 @@
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.2,
       "position": [
-        992,
-        -176
+        1440,
+        96
       ],
       "id": "64f9a270-71f4-4775-bb58-089ae2de96f0",
       "name": "Is_Qualified_Lead"
@@ -306,8 +306,8 @@
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.4,
       "position": [
-        1264,
-        -176
+        1600,
+        -224
       ],
       "id": "26ca7713-4aa9-49ad-aa3d-e12e07499790",
       "name": "Prepare_CRM_Row"
@@ -317,103 +317,111 @@
         "operation": "append",
         "documentId": {
           "__rl": true,
-          "value": "1ZlkyhnYuT5Qz-FUVeh1iLX_L1Plgqas0o_StFWnM-oA",
+          "value": "1ZHeFD5DXvmB6vktw3bjwXkrsx4tZv6VEI72rdKBLZcw",
           "mode": "list",
           "cachedResultName": "IAA_Leads_CRM",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1ZlkyhnYuT5Qz-FUVeh1iLX_L1Plgqas0o_StFWnM-oA/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1ZHeFD5DXvmB6vktw3bjwXkrsx4tZv6VEI72rdKBLZcw/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": "gid=0",
           "mode": "list",
           "cachedResultName": "Sheet1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1ZlkyhnYuT5Qz-FUVeh1iLX_L1Plgqas0o_StFWnM-oA/edit#gid=0"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1ZHeFD5DXvmB6vktw3bjwXkrsx4tZv6VEI72rdKBLZcw/edit#gid=0"
         },
         "columns": {
           "mappingMode": "defineBelow",
           "value": {
-            "| session_id |": "={{ $json.session_id }}",
-            "| user_name |": "={{ $json.user_name }}",
-            "| email |": "={{ $json.email }}",
-            "| message |": "={{ $json.message }}",
-            "| lead_intent |": "={{ $json.lead_intent }}",
-            "| lead_score |": "={{ $json.lead_score }}",
-            "| status |": "={{ $json.status }}",
-            "| timestamp |": "={{ $json.timestamp }}"
+            "session_id": "={{ $json.session_id }}",
+            "user_name": "={{ $json.user_name }}",
+            "email": "={{ $json.email }}",
+            "message": "={{ $json.message }}",
+            "lead_intent": "={{ $json.lead_intent }}",
+            "lead_score": "={{ $json.lead_score }}",
+            "status": "={{ $json.status }}",
+            "timestamp": "={{ $json.timestamp }}"
           },
           "matchingColumns": [],
           "schema": [
             {
-              "id": "| session_id |",
-              "displayName": "| session_id |",
+              "id": "session_id",
+              "displayName": "session_id",
               "required": false,
               "defaultMatch": false,
               "display": true,
               "type": "string",
-              "canBeUsedToMatch": true
+              "canBeUsedToMatch": true,
+              "removed": false
             },
             {
-              "id": "| user_name |",
-              "displayName": "| user_name |",
+              "id": "user_name",
+              "displayName": "user_name",
               "required": false,
               "defaultMatch": false,
               "display": true,
               "type": "string",
-              "canBeUsedToMatch": true
+              "canBeUsedToMatch": true,
+              "removed": false
             },
             {
-              "id": "| email |",
-              "displayName": "| email |",
+              "id": "email",
+              "displayName": "email",
               "required": false,
               "defaultMatch": false,
               "display": true,
               "type": "string",
-              "canBeUsedToMatch": true
+              "canBeUsedToMatch": true,
+              "removed": false
             },
             {
-              "id": "| message |",
-              "displayName": "| message |",
+              "id": "message",
+              "displayName": "message",
               "required": false,
               "defaultMatch": false,
               "display": true,
               "type": "string",
-              "canBeUsedToMatch": true
+              "canBeUsedToMatch": true,
+              "removed": false
             },
             {
-              "id": "| lead_intent |",
-              "displayName": "| lead_intent |",
+              "id": "lead_intent",
+              "displayName": "lead_intent",
               "required": false,
               "defaultMatch": false,
               "display": true,
               "type": "string",
-              "canBeUsedToMatch": true
+              "canBeUsedToMatch": true,
+              "removed": false
             },
             {
-              "id": "| lead_score |",
-              "displayName": "| lead_score |",
+              "id": "lead_score",
+              "displayName": "lead_score",
               "required": false,
               "defaultMatch": false,
               "display": true,
               "type": "string",
-              "canBeUsedToMatch": true
+              "canBeUsedToMatch": true,
+              "removed": false
             },
             {
-              "id": "| status |",
-              "displayName": "| status |",
+              "id": "status",
+              "displayName": "status",
               "required": false,
               "defaultMatch": false,
               "display": true,
               "type": "string",
-              "canBeUsedToMatch": true
+              "canBeUsedToMatch": true,
+              "removed": false
             },
             {
-              "id": "| timestamp |",
-              "displayName": "| timestamp |",
+              "id": "timestamp",
+              "displayName": "timestamp",
               "required": false,
               "defaultMatch": false,
               "display": true,
               "type": "string",
-              "canBeUsedToMatch": true
+              "canBeUsedToMatch": true,
+              "removed": false
             }
           ],
           "attemptToConvertTypes": false,
@@ -424,8 +432,8 @@
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.7,
       "position": [
-        1536,
-        -128
+        1824,
+        -96
       ],
       "id": "7d0a1fa7-e5b7-4ca7-bc0f-dabe48dd40ff",
       "name": "Append row in sheet",
@@ -448,7 +456,7 @@
           "conditions": [
             {
               "id": "1f5277aa-f8fd-46ab-a43c-88ed3dd3105c",
-              "leftValue": "={{ $json.followup_required = true }}",
+              "leftValue": "={{ $node[\"Parse_AI_Output\"].json.followup_required === true || $node[\"Parse_AI_Output\"].json.followup_required === 'true' }}",
               "rightValue": "=",
               "operator": {
                 "type": "boolean",
@@ -464,8 +472,8 @@
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.2,
       "position": [
-        1168,
-        64
+        1856,
+        368
       ],
       "id": "df532dbb-cf9e-4f6c-8beb-b6fc12bdcc96",
       "name": "Followup_Check"
@@ -480,8 +488,8 @@
       "type": "n8n-nodes-base.gmail",
       "typeVersion": 2.1,
       "position": [
-        1536,
-        96
+        2224,
+        -208
       ],
       "id": "7ef26d9d-bcd1-47cf-bc6c-2a788be9e24b",
       "name": "Send_Followup_Email",
@@ -499,73 +507,73 @@
           "assignments": [
             {
               "id": "6bf73390-1b25-4395-85b6-07c0c18488eb",
-              "name": "session_id",
+              "name": "=session_id",
               "value": "={{ $node[\"Normalize_Chat_Input\"].json.session_id }}",
               "type": "string"
             },
             {
               "id": "2538ea3e-c88f-45d6-bf47-460ebb424a7a",
-              "name": "user_name",
+              "name": "=user_name",
               "value": "={{ $node[\"Normalize_Chat_Input\"].json.user_name }}",
               "type": "string"
             },
             {
               "id": "9e0fabc9-8a47-4a7c-8d3b-b4cdade98c76",
-              "name": "email",
+              "name": "=email",
               "value": "={{ $node[\"Normalize_Chat_Input\"].json.email }}",
               "type": "string"
             },
             {
               "id": "393f87f9-8260-4e87-840e-357eaa54b769",
-              "name": "message",
+              "name": "=message",
               "value": "={{ $node[\"Normalize_Chat_Input\"].json.message }}",
               "type": "string"
             },
             {
               "id": "15e72a78-abdc-4a87-ae17-c49cc19befcd",
-              "name": "ai_reply",
+              "name": "=ai_reply",
               "value": "={{ $node[\"Parse_AI_Output\"].json.reply }}",
               "type": "string"
             },
             {
               "id": "a44a3460-416c-4998-839d-2ed79e5e0d64",
-              "name": "lead_intent",
+              "name": "=lead_intent",
               "value": "={{ $node[\"Parse_AI_Output\"].json.lead_intent }}",
               "type": "string"
             },
             {
               "id": "de4408b0-5ec8-4260-b7f5-60db410d9650",
-              "name": "lead_score",
+              "name": "=lead_score",
               "value": "={{ $node[\"Parse_AI_Output\"].json.lead_score }}",
               "type": "string"
             },
             {
               "id": "af69d62f-66fd-4606-8beb-e889604b1543",
-              "name": "followup_required",
+              "name": "=followup_required",
               "value": "={{ $node[\"Parse_AI_Output\"].json.followup_required }}",
               "type": "string"
             },
             {
               "id": "7daf58b8-5ce4-4f17-9612-9540438174cd",
-              "name": "contact_detected",
+              "name": "=contact_detected",
               "value": "={{ $node[\"Parse_AI_Output\"].json.contact_detected }}",
               "type": "string"
             },
             {
               "id": "6fab5f2c-b5e1-4bd5-94f6-fbe35b108f32",
-              "name": "crm_status",
-              "value": "={{ $node[\"Prepare_CRM_Row\"].json.status }}",
+              "name": "=crm_status",
+              "value": "={{ $('Append row in sheet').isExecuted ? 'Added' : 'Not qualified' }}",
               "type": "string"
             },
             {
               "id": "27f47449-6fe7-4954-9219-dae6eca8f8fb",
-              "name": "email_sent",
-              "value": "={{ $node[\"Send_Followup_Email\"] ? true : false }}",
+              "name": "=email_sent",
+              "value": "={{ $('Send_Followup_Email').isExecuted ? true : false }}",
               "type": "string"
             },
             {
               "id": "45012bcd-6d74-43c8-8fa9-539f53000541",
-              "name": "timestamp",
+              "name": "=timestamp",
               "value": "={{ $now }}",
               "type": "string"
             }
@@ -576,8 +584,8 @@
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.4,
       "position": [
-        1824,
-        -32
+        2272,
+        96
       ],
       "id": "80310202-330d-4ea0-8196-b0f2f776ff60",
       "name": "Admin_Logging_Row"
@@ -587,33 +595,33 @@
         "operation": "append",
         "documentId": {
           "__rl": true,
-          "value": "1u4MBBxYZVD1dr6q3MX9VgnzcAPOwIJynijbQOHPZ5Jk",
+          "value": "1N8wvHc-Sx_E4mqibzHvIWKx_YlGZd9mccniURRQzHLY",
           "mode": "list",
           "cachedResultName": "IAA_Admin_Logs",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1u4MBBxYZVD1dr6q3MX9VgnzcAPOwIJynijbQOHPZ5Jk/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1N8wvHc-Sx_E4mqibzHvIWKx_YlGZd9mccniURRQzHLY/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": "gid=0",
           "mode": "list",
           "cachedResultName": "Sheet1",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1u4MBBxYZVD1dr6q3MX9VgnzcAPOwIJynijbQOHPZ5Jk/edit#gid=0"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1N8wvHc-Sx_E4mqibzHvIWKx_YlGZd9mccniURRQzHLY/edit#gid=0"
         },
         "columns": {
           "mappingMode": "defineBelow",
           "value": {
-            "session_id": "={{ $node[\"Normalize_Chat_Input\"].json.session_id }}",
-            "user_name": "={{ $node[\"Normalize_Chat_Input\"].json.user_name }}",
-            "email": "={{ $node[\"Normalize_Chat_Input\"].json.email }}",
-            "message": "={{ $node[\"Normalize_Chat_Input\"].json.message }}",
-            "ai_reply": "={{ $node[\"Parse_AI_Output\"].json.reply }}",
-            "lead_intent": "={{ $node[\"Parse_AI_Output\"].json.lead_intent }}",
-            "lead_score": "={{ $node[\"Parse_AI_Output\"].json.lead_score }}",
-            "followup_required": "={{ $node[\"Parse_AI_Output\"].json.followup_required }}",
-            "contact_detected": "={{ $node[\"Parse_AI_Output\"].json.contact_detected }}",
-            "crm_status": "={{ $node[\"Prepare_CRM_Row\"].json.status }}",
-            "email_sent": "={{ $node[\"Send_Followup_Email\"] ? true : false }}",
-            "timestamp": "={{ $now }}"
+            "session_id": "={{ $json.session_id }}",
+            "user_name": "={{ $json.user_name }}",
+            "email": "={{ $json.email }}",
+            "message": "={{ $json.message }}",
+            "ai_reply": "={{ $json.ai_reply }}",
+            "lead_intent": "={{ $json.lead_intent }}",
+            "lead_score": "={{ $json.lead_score }}",
+            "followup_required": "={{ $json.followup_required }}",
+            "contact_detected": "={{ $json.contact_detected }}",
+            "crm_status": "={{ $json.crm_status }}",
+            "email_sent": "={{ $json.email_sent }}",
+            "timestamp": "={{ $json.timestamp }}"
           },
           "matchingColumns": [],
           "schema": [
@@ -734,8 +742,8 @@
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.7,
       "position": [
-        2064,
-        -32
+        2480,
+        96
       ],
       "id": "140c2123-e0af-4318-a7d1-2201a4644282",
       "name": "IAA_Admin_Logs",
@@ -745,6 +753,216 @@
           "name": "Google Sheets account 2"
         }
       }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "ccc8d50b-7a1e-44b7-9bd0-cbe894a114c3",
+              "leftValue": "={{ $json.message }}",
+              "rightValue": "=",
+              "operator": {
+                "type": "string",
+                "operation": "notEmpty",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        320,
+        112
+      ],
+      "id": "81b8eca2-b170-4f82-9651-c6e47bd1b12f",
+      "name": "Validate_Chat_Input"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "1Sl0b5wKHzg6oB59EUcr8lndK80TNjagEVxJQxmAdexY",
+          "mode": "list",
+          "cachedResultName": "IAA_Chatbot_Conversations",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1Sl0b5wKHzg6oB59EUcr8lndK80TNjagEVxJQxmAdexY/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Sheet1",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1Sl0b5wKHzg6oB59EUcr8lndK80TNjagEVxJQxmAdexY/edit#gid=0"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "session_id": "={{ $('Normalize_Chat_Input').item.json.session_id }}",
+            "message": "={{ $('Normalize_Chat_Input').item.json.message }}",
+            "ai_reply": "={{ $('Parse_AI_Output').item.json.reply }}",
+            "user_name": "={{ $('Normalize_Chat_Input').item.json.user_name }}",
+            "email": "={{ $('Normalize_Chat_Input').item.json.email }}",
+            "timestamp": "={{ $now }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "session_id",
+              "displayName": "session_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "message",
+              "displayName": "message",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "ai_reply",
+              "displayName": "ai_reply",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "user_name",
+              "displayName": "user_name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "email",
+              "displayName": "email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "timestamp",
+              "displayName": "timestamp",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        1056,
+        304
+      ],
+      "id": "24678d73-15f4-49fa-b4ac-97fc920c1649",
+      "name": "Save_Conversation_Memory",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "4vCU89pQ22AqQjf7",
+          "name": "Google Sheets account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a7b9336f-f653-4049-af35-490f507f68a0",
+              "name": "crm_status",
+              "value": "Not qualified",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1600,
+        368
+      ],
+      "id": "47902d2d-29b7-4278-a43f-856bd2de7de7",
+      "name": "CRM_Not_Added"
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        1264,
+        96
+      ],
+      "id": "6bd01643-16bd-41e0-b697-cd10d4d3e2be",
+      "name": "Merge_AI_and_Memory"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "e4a4452f-6e0f-422f-be0b-b373ca0db6a1",
+              "leftValue": "={{ $node[\"Normalize_Chat_Input\"].json.email }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "notEmpty",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1952,
+        96
+      ],
+      "id": "b4d54d92-7237-40eb-9392-99f81ed1bf09",
+      "name": "Validate_Followup_Email"
     }
   ],
   "pinData": {},
@@ -764,7 +982,7 @@
       "main": [
         [
           {
-            "node": "Load_Conversation_Memory",
+            "node": "Validate_Chat_Input",
             "type": "main",
             "index": 0
           }
@@ -808,12 +1026,12 @@
       "main": [
         [
           {
-            "node": "Is_Qualified_Lead",
+            "node": "Save_Conversation_Memory",
             "type": "main",
             "index": 0
           },
           {
-            "node": "Followup_Check",
+            "node": "Merge_AI_and_Memory",
             "type": "main",
             "index": 0
           }
@@ -825,6 +1043,13 @@
         [
           {
             "node": "Prepare_CRM_Row",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "CRM_Not_Added",
             "type": "main",
             "index": 0
           }
@@ -846,7 +1071,14 @@
       "main": [
         [
           {
-            "node": "Send_Followup_Email",
+            "node": "Validate_Followup_Email",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Admin_Logging_Row",
             "type": "main",
             "index": 0
           }
@@ -857,7 +1089,7 @@
       "main": [
         [
           {
-            "node": "Admin_Logging_Row",
+            "node": "Followup_Check",
             "type": "main",
             "index": 0
           }
@@ -885,13 +1117,75 @@
           }
         ]
       ]
+    },
+    "Validate_Chat_Input": {
+      "main": [
+        [
+          {
+            "node": "Load_Conversation_Memory",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Save_Conversation_Memory": {
+      "main": [
+        [
+          {
+            "node": "Merge_AI_and_Memory",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "CRM_Not_Added": {
+      "main": [
+        [
+          {
+            "node": "Followup_Check",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge_AI_and_Memory": {
+      "main": [
+        [
+          {
+            "node": "Is_Qualified_Lead",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validate_Followup_Email": {
+      "main": [
+        [
+          {
+            "node": "Send_Followup_Email",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Admin_Logging_Row",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     }
   },
   "active": false,
   "settings": {
     "executionOrder": "v1"
   },
-  "versionId": "9972480b-04ba-4f27-a5d1-51433a1dda43",
+  "versionId": "c3807141-8c39-424b-8fc8-6154e65ed898",
   "meta": {
     "templateCredsSetupCompleted": true,
     "instanceId": "2770290754f0310989c17fc8f84e5f2ae32982842da168d913db600669208db7"
